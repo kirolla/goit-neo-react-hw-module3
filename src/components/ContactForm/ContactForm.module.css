@@ -1,0 +1,51 @@
+.card {
+  border: 1px solid #4b4b4b;
+  padding: 20px;
+  border-radius: 3px;
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 400px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+}
+
+.form label {
+  font-weight: normal;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.form input {
+  margin-bottom: 10px;
+  border-radius: 3px;
+  border: 1px solid #4b4b4b;
+  padding: 6px;
+}
+
+button {
+  display: inline-block;
+  align-self: center;
+  margin-top: 15px;
+  padding: 6px 12px;
+  border: 1px solid #4b4b4b;
+  color: rgb(0, 0, 0);
+  background-color: #e0e0e0;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #c5c5c5;
+}
+
+.error {
+  color: rgb(255, 27, 27);
+  font-size: 12px;
+  margin: -6px 0 4px 0;
+}

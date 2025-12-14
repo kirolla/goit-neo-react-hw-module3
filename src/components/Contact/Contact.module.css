@@ -1,0 +1,50 @@
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #4b4b4b;
+  padding: 16px;
+  border-radius: 3px;
+  background: #fff;
+  min-width: 320px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon {
+  font-size: 18px;
+  color: #333;
+}
+
+.deleteBtnWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.deleteBtn {
+  padding: 6px 12px;
+  border: 1px solid #5c5c5c;
+  background-color: #e0e0e0;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+  margin: 0;
+}
+
+.deleteBtn:hover {
+  background-color: #c5c5c5;
+}

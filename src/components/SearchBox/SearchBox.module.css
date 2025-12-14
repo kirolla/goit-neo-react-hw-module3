@@ -1,0 +1,21 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 400px;
+  margin-bottom: 20px;
+}
+
+.form label {
+  font-weight: normal;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.form input {
+  margin-bottom: 10px;
+  border-radius: 3px;
+  border: 1px solid #4b4b4b;
+  padding: 6px;
+  width: 100%;
+}
